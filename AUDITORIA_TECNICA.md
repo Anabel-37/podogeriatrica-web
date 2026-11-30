@@ -15,7 +15,8 @@
 ## 1. Herramientas utilizadas y auditoría oficial Lighthouse (SPEC 06)
 
 ### Herramientas ejecutadas efectivamente
-- **Google Lighthouse CLI `13.6.0` (vía `npx`) + Node.js `v26.13.1` / npm `11.20.0` + Google Chrome Headless:** auditoría oficial en modalidad **móvil** sobre `http://127.0.0.1:8080/` evaluando las cuatro categorías (Rendimiento, Accesibilidad, Prácticas recomendadas y SEO), con exportación real en formatos HTML y JSON dentro de `evidencias-tecnicas/`.
+- **Google Lighthouse CLI `13.6.0` (vía `npx`) + Node.js `v26.13.1` / npm `11.20.0` + Google Chrome Headless:** auditoría oficial en modalidad **móvil** sobre `http://127.0.0.1:8080/` y posteriormente sobre `https://podogeriatrica-web.vercel.app/` (3 mediciones consecutivas), evaluando las cuatro categorías (Rendimiento, Accesibilidad, Prácticas recomendadas y SEO), con exportación real en formatos HTML y JSON dentro de `evidencias-tecnicas/`.
+- **Google PageSpeed Insights (servicio web oficial de Google):** evaluación adicional realizada personalmente por la alumna el 29 de noviembre de 2026 (`19:47:40, GMT-6`) en modalidad **dispositivos móviles** sobre `https://podogeriatrica-web.vercel.app/` (motor Lighthouse `13.6.0`, Moto G Power emulado, red 4G lenta), como verificación externa independiente de la infraestructura de Google distinta de Lighthouse CLI local.
 - **Google Chrome Headless vía Chrome DevTools Protocol (CDP):** auditoría complementaria DOM/WCAG 2.1/WAI-ARIA 1.2/SEO/Red/Cookies y responsividad real en `360`, `390`, `768`, `1024` y `1440` px sobre `index.html` y `aviso-de-privacidad.html`.
 - **Verificación HTTP directa con Python (`urllib`):** comprobación de códigos de estado de enlaces internos, 5 cursos/certificaciones, 3 productos destacados, 10 módulos descargables (`10/10` con `200 OK`), Google Maps (CDMX y Querétaro) y Facebook institucional.
 
@@ -34,6 +35,27 @@
 | **Producción Vercel 1 (`https://podogeriatrica-web.vercel.app/`)** | **100** | **100** | **100** | **100** | **0,9 s** | **1,9 s** | **0,9 s** | **10 ms** | **0,025** |
 | **Producción Vercel 2 (`https://podogeriatrica-web.vercel.app/`)** | **100** | **100** | **100** | **100** | **0,8 s** | **1,1 s** | **0,8 s** | **0 ms** | **0,024** |
 | **Producción Vercel 3 (`https://podogeriatrica-web.vercel.app/`)** | **100** | **100** | **100** | **100** | **0,8 s** | **1,1 s** | **0,8 s** | **0 ms** | **0,024** |
+
+### Evaluación adicional en Google PageSpeed Insights (servicio web oficial — móvil)
+
+De manera complementaria e independiente a las tres auditorías ejecutadas mediante **Lighthouse CLI (`npx lighthouse` + Chrome Headless local)** contra la URL pública de Vercel, la alumna realizó personalmente una evaluación a través de **Google PageSpeed Insights** (servicio web remoto administrado por Google):
+
+- **URL evaluada:** `https://podogeriatrica-web.vercel.app/`
+- **Fecha y hora del informe:** 29 de noviembre de 2026 · `19:47:40, GMT-6`
+- **Modalidad y entorno:** Dispositivos móviles · Lighthouse `13.6.0` · Moto G Power emulado · Red 4G lenta
+- **Enlace directo al informe:** https://pagespeed.web.dev/analysis/https-podogeriatrica-web-vercel-app/nn67sbsta6xqrqp9eqrg5t?form_factor=mobile
+- **Respaldo:** Capturas de pantalla verificadas por la alumna y enlace directo público.
+
+| Metodología de evaluación | Rendimiento | Accesibilidad | Recomendaciones / Buenas prácticas | SEO | FCP | LCP | Speed Index | TBT | CLS |
+| :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
+| **Lighthouse CLI `13.6.0` (3 corridas sobre Vercel, ejecución local)** | **100** | **100** | **100** | **100** | `0,8 s` | `1,1 s` | `0,8 s` | `0 ms` | `0,024` |
+| **Google PageSpeed Insights web (`19:47:40, GMT-6`, infraestructura Google)** | **100** | **100** | **100** | **100** | `0,8 s` | `1,1 s` | `0,8 s` | `0 ms` | `0,05` |
+
+**Observaciones documentadas del informe de PageSpeed Insights (sin cambios técnicos derivados):**
+1. **Pruebas de laboratorio:** las cuatro categorías principales (Rendimiento, Accesibilidad, Recomendaciones y SEO) alcanzaron **`100 / 100`**.
+2. **Navegación con agentes:** reportó `1/2`, correspondiente a una categoría adicional en desarrollo de Google PageSpeed Insights (no forma parte de las cuatro categorías principales evaluadas por la rúbrica).
+3. **Datos de campo (usuarios reales / CrUX):** no se muestran datos de campo debido a la ausencia de volumen histórico de tráfico real de usuarios en la landing académica recién publicada.
+4. No se realizaron modificaciones técnicas ni optimizaciones adicionales derivadas de estas observaciones, conservando íntegra la versión visual y funcional aprobada.
 
 ### Optimización no destructiva de imágenes aplicada (originales intactos)
 
@@ -130,7 +152,8 @@ Evidencias reales guardadas en:
 - `evidencias-tecnicas/lighthouse-movil-opt-2.report.html` y `.json` — Optimización 2 (`97 / 100 / 100 / 100`).
 - `evidencias-tecnicas/lighthouse-movil-final-1.report.html` / `.json`, `final-2` y `final-3` — **Tres mediciones consecutivas finales de estabilidad** (`98 / 100 / 100 / 100` en las tres ejecuciones).
 - `evidencias-tecnicas/lighthouse-movil-hero-restaurado.report.html` y `.json` — Comprobación real posterior a restaurar la fotografía del Hero sin difuminado desde `img/foto-grupal-original.jpeg` (`98 / 100 / 100 / 100`).
-- `evidencias-tecnicas/lighthouse-vercel-movil-1.report.html` / `.json`, `2` y `3` — **Tres mediciones reales consecutivas en producción sobre Vercel (`https://podogeriatrica-web.vercel.app/`)**: **`100 / 100 / 100 / 100`** en las tres ejecuciones (compresión Brotli `11.6 KB`, `FCP: 0,8 s`, `LCP: 1,1 s`, `TBT: 0 ms`, `CLS: 0,024`).
+- `evidencias-tecnicas/lighthouse-vercel-movil-1.report.html` / `.json`, `2` y `3` — **Tres mediciones reales consecutivas en producción sobre Vercel (`https://podogeriatrica-web.vercel.app/`) mediante Lighthouse CLI**: **`100 / 100 / 100 / 100`** en las tres ejecuciones (compresión Brotli `11.6 KB`, `FCP: 0,8 s`, `LCP: 1,1 s`, `TBT: 0 ms`, `CLS: 0,024`).
+- **Informe en línea de Google PageSpeed Insights (móvil, 29/11/2026 `19:47:40, GMT-6`):** https://pagespeed.web.dev/analysis/https-podogeriatrica-web-vercel-app/nn67sbsta6xqrqp9eqrg5t?form_factor=mobile — **`100 / 100 / 100 / 100`** en las cuatro categorías principales de laboratorio (`FCP: 0,8 s`, `LCP: 1,1 s`, `Speed Index: 0,8 s`, `TBT: 0 ms`, `CLS: 0,05`; Navegación con agentes `1/2` en desarrollo; sin datos de campo CrUX).
 - `evidencias-tecnicas/auditoria-tecnica-inicial.json` y `auditoria-tecnica-posterior.json` — Snapshots Chrome CDP (SEO + WCAG + ARIA + responsivo).
 - `evidencias-tecnicas/verificacion-enlaces-modulos.json` — Verificación HTTP de los 10 módulos educativos digitales (`10/10` con `200 OK`).
 
