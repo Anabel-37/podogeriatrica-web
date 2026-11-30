@@ -1,0 +1,260 @@
+{
+  "timestamp": "2026-11-29 17:28:14",
+  "lighthouse_cli_available": false,
+  "lighthouse_impediment": "Node.js, npm, npx y Lighthouse CLI no están instalados en el sistema macOS local (node/npm/npx/lighthouse no encontrados en PATH ni en /opt/homebrew, /usr/local, ~/.nvm).",
+  "tool_used": "Google Chrome Headless (Chrome DevTools Protocol) en emulación móvil 412x823 DPR 1.75 + auditoría automatizada DOM/WCAG/ARIA/SEO/Network",
+  "network_total_reqs": 57,
+  "network_total_kb": 4539.1,
+  "external_network_reqs": [],
+  "cookies_count": 0,
+  "console_errors_count": 0,
+  "audit_main": {
+    "cwv": {
+      "fcp_ms": 36,
+      "lcp_ms": 36,
+      "lcpEl": "IMG.hero-imagen",
+      "cls": 0
+    },
+    "timing": {
+      "dcl_ms": 10,
+      "load_ms": 25
+    },
+    "fonts": [
+      "Montserrat:600:loaded",
+      "Montserrat:700:loaded",
+      "Open Sans:400:loaded",
+      "Open Sans:600:loaded"
+    ],
+    "seo": {
+      "lang": "es-MX",
+      "title": "PODOGERIÁTRICA | Curso de Podología y Certificación SEP-CONOCER",
+      "titleLen": 63,
+      "desc": "PODOGERIÁTRICA: curso presencial de podología de 7 meses en CDMX y Querétaro, certificaciones SEP-CONOCER EC1417, EC0616 y EC0669, instrumental y módulos.",
+      "descLen": 154,
+      "viewport": "width=device-width, initial-scale=1",
+      "robots": "index, follow",
+      "canonical": "https://podogeriatrica-web.vercel.app/",
+      "favicon": "img/logo-podogeriatrica.png",
+      "og": {
+        "og:type": "website",
+        "og:locale": "es_MX",
+        "og:site_name": "PODOGERIÁTRICA Capacitación y Certificaciones",
+        "og:url": "https://podogeriatrica-web.vercel.app/",
+        "og:title": "PODOGERIÁTRICA | Curso de Podología y Certificación SEP-CONOCER",
+        "og:description": "Aprende podología desde cero en CDMX y Querétaro, profesionalízate con prácticas supervisadas y conoce las certificaciones oficiales SEP-CONOCER EC1417, EC0616 y EC0669.",
+        "og:image": "https://podogeriatrica-web.vercel.app/img/hero-podologia.jpg"
+      },
+      "jsonLdCount": 0,
+      "h1Count": 1,
+      "h2Count": 9,
+      "h3Count": 39,
+      "headingSkips": []
+    },
+    "footerHeadings": [
+      "H3",
+      "H3"
+    ],
+    "lowContrast": [],
+    "ariaIssuesCount": 0,
+    "ariaIssuesSample": [],
+    "smallTargetsCount": 0,
+    "smallTargetsSample": [],
+    "totalImgs": 25,
+    "brokenImgs": [],
+    "oversizedImgs": [
+      {
+        "src": "img/logo-podogeriatrica.png",
+        "nat": "1576x998",
+        "disp": "82x52"
+      },
+      {
+        "src": "img/hero-podologia.jpg",
+        "nat": "1200x900",
+        "disp": "380x285"
+      },
+      {
+        "src": "img/flyers/curso-cdmx.webp",
+        "nat": "900x900",
+        "disp": "340x340"
+      },
+      {
+        "src": "img/productos/kit-fresas-lijas.webp",
+        "nat": "800x800",
+        "disp": "280x280"
+      },
+      {
+        "src": "img/logo-podogeriatrica.png",
+        "nat": "1576x998",
+        "disp": "95x60"
+      }
+    ],
+    "functional": {
+      "c1Count": 5,
+      "c2Count": 10,
+      "faqCount": 7,
+      "kbC1": "2 / 5",
+      "kbC2Unchanged": "1 / 10"
+    },
+    "cookieStr": ""
+  },
+  "priv_seo": {
+    "lang": "es-MX",
+    "title": "Aviso de Privacidad Integral | PODOGERIÁTRICA Capacitación y Certificaciones",
+    "desc": "Aviso de Privacidad Integral de PODOGERIÁTRICA Capacitación y Certificaciones: tratamiento y protección de datos personales y ejercicio de derechos ARCO.",
+    "canonical": "https://podogeriatrica-web.vercel.app/aviso-de-privacidad.html",
+    "favicon": "img/logo-podogeriatrica.png",
+    "og": {
+      "og:type": "website",
+      "og:locale": "es_MX",
+      "og:site_name": "PODOGERIÁTRICA Capacitación y Certificaciones",
+      "og:url": "https://podogeriatrica-web.vercel.app/aviso-de-privacidad.html",
+      "og:title": "Aviso de Privacidad Integral | PODOGERIÁTRICA",
+      "og:description": "Consulta el Aviso de Privacidad Integral de PODOGERIÁTRICA Capacitación y Certificaciones."
+    },
+    "h1Count": 1,
+    "h2Count": 12
+  },
+  "responsive": {
+    "index": {
+      "360": {
+        "targetW": 360,
+        "iw": 360,
+        "sw": 360,
+        "overflow": false
+      },
+      "390": {
+        "targetW": 390,
+        "iw": 390,
+        "sw": 390,
+        "overflow": false
+      },
+      "768": {
+        "targetW": 768,
+        "iw": 768,
+        "sw": 768,
+        "overflow": false
+      },
+      "1024": {
+        "targetW": 1024,
+        "iw": 1024,
+        "sw": 1024,
+        "overflow": false
+      },
+      "1440": {
+        "targetW": 1440,
+        "iw": 1440,
+        "sw": 1440,
+        "overflow": false
+      }
+    },
+    "privacidad": {
+      "360": {
+        "targetW": 360,
+        "iw": 360,
+        "sw": 360,
+        "overflow": false
+      },
+      "390": {
+        "targetW": 390,
+        "iw": 390,
+        "sw": 390,
+        "overflow": false
+      },
+      "768": {
+        "targetW": 768,
+        "iw": 768,
+        "sw": 768,
+        "overflow": false
+      },
+      "1024": {
+        "targetW": 1024,
+        "iw": 1024,
+        "sw": 1024,
+        "overflow": false
+      },
+      "1440": {
+        "targetW": 1440,
+        "iw": 1440,
+        "sw": 1440,
+        "overflow": false
+      }
+    }
+  },
+  "network_assets": [
+    {
+      "url": "/img/logo-podogeriatrica.png",
+      "status": 200,
+      "kb": 386.2
+    },
+    {
+      "url": "/img/logo-podogeriatrica.png",
+      "status": 200,
+      "kb": 386.2
+    },
+    {
+      "url": "/img/logo-podogeriatrica.png",
+      "status": 200,
+      "kb": 386.2
+    },
+    {
+      "url": "/img/logo-podogeriatrica.png",
+      "status": 200,
+      "kb": 386.2
+    },
+    {
+      "url": "/img/logo-podogeriatrica.png",
+      "status": 200,
+      "kb": 386.2
+    },
+    {
+      "url": "/img/logo-podogeriatrica.png",
+      "status": 200,
+      "kb": 386.2
+    },
+    {
+      "url": "/img/hero-podologia.jpg",
+      "status": 200,
+      "kb": 191.3
+    },
+    {
+      "url": "/img/hero-podologia.jpg",
+      "status": 200,
+      "kb": 191.3
+    },
+    {
+      "url": "/img/flyers/certificacion-ec0669.webp",
+      "status": 200,
+      "kb": 127.9
+    },
+    {
+      "url": "/img/flyers/certificacion-ec0616.webp",
+      "status": 200,
+      "kb": 100.5
+    },
+    {
+      "url": "/img/flyers/curso-cdmx.webp",
+      "status": 200,
+      "kb": 100.3
+    },
+    {
+      "url": "/img/flyers/curso-cdmx.webp",
+      "status": 200,
+      "kb": 100.3
+    },
+    {
+      "url": "/img/flyers/curso-queretaro.webp",
+      "status": 200,
+      "kb": 97.2
+    },
+    {
+      "url": "/img/flyers/certificacion-ec1417.webp",
+      "status": 200,
+      "kb": 95.6
+    },
+    {
+      "url": "/img/galeria/comunidad-02.webp",
+      "status": 200,
+      "kb": 78.8
+    }
+  ]
+}

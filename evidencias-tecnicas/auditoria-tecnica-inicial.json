@@ -1,0 +1,361 @@
+{
+  "timestamp": "2026-11-29 17:24:59",
+  "lighthouse_cli_available": false,
+  "lighthouse_impediment": "Node.js, npm, npx y Lighthouse CLI no están instalados en el sistema macOS local (node/npm/npx/lighthouse no encontrados en PATH ni en /opt/homebrew, /usr/local, ~/.nvm).",
+  "tool_used": "Google Chrome Headless (Chrome DevTools Protocol) en emulación móvil 412x823 DPR 1.75 + auditoría automatizada DOM/WCAG/ARIA/SEO/Network",
+  "network_total_reqs": 78,
+  "network_total_kb": 1912.1,
+  "external_network_reqs": [],
+  "cookies_count": 0,
+  "console_errors_count": 0,
+  "audit_main": {
+    "cwv": {
+      "fcp_ms": 40,
+      "lcp_ms": 40,
+      "lcpEl": "IMG.hero-imagen",
+      "cls": 0
+    },
+    "timing": {
+      "dcl_ms": 13,
+      "load_ms": 31
+    },
+    "fonts": [
+      "Montserrat:600:loaded",
+      "Montserrat:700:loaded",
+      "Open Sans:400:loaded",
+      "Open Sans:600:loaded"
+    ],
+    "seo": {
+      "lang": "es-MX",
+      "title": "PODOGERIÁTRICA | Curso Presencial de Podología y Certificaciones SEP-CONOCER",
+      "titleLen": 76,
+      "desc": "PODOGERIÁTRICA Capacitación y Certificaciones: curso presencial de podología de 7 meses en CDMX y Querétaro, certificaciones SEP-CONOCER EC1417, EC0616 y EC0669, instrumental podológico y módulos educativos digitales.",
+      "descLen": 217,
+      "viewport": "width=device-width, initial-scale=1",
+      "robots": "index, follow",
+      "canonical": "https://podogeriatrica-web.vercel.app/",
+      "favicon": "img/logo-podogeriatrica.png",
+      "og": {
+        "og:type": "website",
+        "og:locale": "es_MX",
+        "og:site_name": "PODOGERIÁTRICA Capacitación y Certificaciones",
+        "og:url": "https://podogeriatrica-web.vercel.app/",
+        "og:title": "PODOGERIÁTRICA | Curso Presencial de Podología y Certificaciones SEP-CONOCER",
+        "og:description": "Aprende podología desde cero en CDMX y Querétaro, profesionalízate con prácticas supervisadas y conoce las certificaciones oficiales SEP-CONOCER EC1417, EC0616 y EC0669.",
+        "og:image": "https://podogeriatrica-web.vercel.app/img/hero-podologia.jpg"
+      },
+      "jsonLdCount": 0,
+      "h1Count": 1,
+      "h2Count": 9,
+      "h3Count": 39,
+      "headingSkips": []
+    },
+    "footerHeadings": [
+      "H3",
+      "H3"
+    ],
+    "lowContrast": [
+      {
+        "tag": "SPAN",
+        "cls": "",
+        "text": "★★★★★",
+        "ratio": 3.3,
+        "min": 4.5,
+        "fg": "rgb(182, 133, 38)",
+        "bg": "rgb(255,255,255)"
+      },
+      {
+        "tag": "SPAN",
+        "cls": "",
+        "text": "★★★★★",
+        "ratio": 3.3,
+        "min": 4.5,
+        "fg": "rgb(182, 133, 38)",
+        "bg": "rgb(255,255,255)"
+      },
+      {
+        "tag": "SPAN",
+        "cls": "",
+        "text": "★★★★★",
+        "ratio": 3.3,
+        "min": 4.5,
+        "fg": "rgb(182, 133, 38)",
+        "bg": "rgb(255,255,255)"
+      },
+      {
+        "tag": "SPAN",
+        "cls": "",
+        "text": "★★★★★",
+        "ratio": 3.3,
+        "min": 4.5,
+        "fg": "rgb(182, 133, 38)",
+        "bg": "rgb(255,255,255)"
+      }
+    ],
+    "ariaIssuesCount": 15,
+    "ariaIssuesSample": [
+      "tab-missing-aria-controls: Ir al elemento 1: Curso Presencial CDMX",
+      "tab-missing-aria-controls: Ir al elemento 2: Curso Presencial Querétaro",
+      "tab-missing-aria-controls: Ir al elemento 3: Certificación EC1417",
+      "tab-missing-aria-controls: Ir al elemento 4: Certificación EC0616",
+      "tab-missing-aria-controls: Ir al elemento 5: Certificación EC0669",
+      "tab-missing-aria-controls: Ir al módulo 1"
+    ],
+    "smallTargetsCount": 12,
+    "smallTargetsSample": [
+      {
+        "tag": "A",
+        "cls": "",
+        "w": 38,
+        "h": 23,
+        "label": "Curso"
+      },
+      {
+        "tag": "A",
+        "cls": "",
+        "w": 153,
+        "h": 23,
+        "label": "Cursos y certificaciones"
+      },
+      {
+        "tag": "A",
+        "cls": "",
+        "w": 144,
+        "h": 23,
+        "label": "Productos destacados"
+      },
+      {
+        "tag": "A",
+        "cls": "",
+        "w": 188,
+        "h": 23,
+        "label": "Módulos educativos digitales"
+      },
+      {
+        "tag": "A",
+        "cls": "",
+        "w": 130,
+        "h": 23,
+        "label": "Nuestra comunidad"
+      },
+      {
+        "tag": "A",
+        "cls": "",
+        "w": 100,
+        "h": 23,
+        "label": "Nuestras sedes"
+      },
+      {
+        "tag": "A",
+        "cls": "",
+        "w": 139,
+        "h": 23,
+        "label": "Preguntas frecuentes"
+      },
+      {
+        "tag": "A",
+        "cls": "footer-enlace-icono",
+        "w": 186,
+        "h": 23,
+        "label": "WhatsApp: 55 2316 0570"
+      }
+    ],
+    "totalImgs": 25,
+    "brokenImgs": [],
+    "oversizedImgs": [
+      {
+        "src": "img/logo-podogeriatrica.png",
+        "nat": "1576x998",
+        "disp": "82x52"
+      },
+      {
+        "src": "img/hero-podologia.jpg",
+        "nat": "1200x900",
+        "disp": "380x285"
+      },
+      {
+        "src": "img/flyers/curso-cdmx.webp",
+        "nat": "900x900",
+        "disp": "340x340"
+      },
+      {
+        "src": "img/productos/kit-fresas-lijas.webp",
+        "nat": "800x800",
+        "disp": "280x280"
+      },
+      {
+        "src": "img/logo-podogeriatrica.png",
+        "nat": "1576x998",
+        "disp": "95x60"
+      }
+    ],
+    "functional": {
+      "c1Count": 5,
+      "c2Count": 10,
+      "faqCount": 7,
+      "kbC1": "2 / 5",
+      "kbC2Unchanged": "1 / 10"
+    },
+    "cookieStr": ""
+  },
+  "priv_seo": {
+    "lang": "es-MX",
+    "title": "Aviso de Privacidad Integral | PODOGERIÁTRICA Capacitación y Certificaciones",
+    "desc": "Aviso de Privacidad Integral de PODOGERIÁTRICA Capacitación y Certificaciones: tratamiento y protección de datos personales y ejercicio de derechos ARCO.",
+    "canonical": "https://podogeriatrica-web.vercel.app/aviso-de-privacidad.html",
+    "favicon": "img/logo-podogeriatrica.png",
+    "og": {
+      "og:type": "website",
+      "og:locale": "es_MX",
+      "og:site_name": "PODOGERIÁTRICA Capacitación y Certificaciones",
+      "og:url": "https://podogeriatrica-web.vercel.app/aviso-de-privacidad.html",
+      "og:title": "Aviso de Privacidad Integral | PODOGERIÁTRICA",
+      "og:description": "Consulta el Aviso de Privacidad Integral de PODOGERIÁTRICA Capacitación y Certificaciones."
+    },
+    "h1Count": 1,
+    "h2Count": 12
+  },
+  "responsive": {
+    "index": {
+      "360": {
+        "targetW": 360,
+        "iw": 360,
+        "sw": 360,
+        "overflow": false
+      },
+      "390": {
+        "targetW": 390,
+        "iw": 390,
+        "sw": 390,
+        "overflow": false
+      },
+      "768": {
+        "targetW": 768,
+        "iw": 768,
+        "sw": 768,
+        "overflow": false
+      },
+      "1024": {
+        "targetW": 1024,
+        "iw": 1024,
+        "sw": 1024,
+        "overflow": false
+      },
+      "1440": {
+        "targetW": 1440,
+        "iw": 1440,
+        "sw": 1440,
+        "overflow": false
+      }
+    },
+    "privacidad": {
+      "360": {
+        "targetW": 360,
+        "iw": 385,
+        "sw": 385,
+        "overflow": true
+      },
+      "390": {
+        "targetW": 390,
+        "iw": 390,
+        "sw": 390,
+        "overflow": false
+      },
+      "768": {
+        "targetW": 768,
+        "iw": 768,
+        "sw": 768,
+        "overflow": false
+      },
+      "1024": {
+        "targetW": 1024,
+        "iw": 1024,
+        "sw": 1024,
+        "overflow": false
+      },
+      "1440": {
+        "targetW": 1440,
+        "iw": 1440,
+        "sw": 1440,
+        "overflow": false
+      }
+    }
+  },
+  "network_assets": [
+    {
+      "url": "/img/logo-podogeriatrica.png",
+      "status": 200,
+      "kb": 386.2
+    },
+    {
+      "url": "/img/hero-podologia.jpg",
+      "status": 200,
+      "kb": 191.3
+    },
+    {
+      "url": "/img/flyers/certificacion-ec0669.webp",
+      "status": 200,
+      "kb": 127.9
+    },
+    {
+      "url": "/img/flyers/certificacion-ec0616.webp",
+      "status": 200,
+      "kb": 100.5
+    },
+    {
+      "url": "/img/flyers/curso-cdmx.webp",
+      "status": 200,
+      "kb": 100.3
+    },
+    {
+      "url": "/img/flyers/curso-queretaro.webp",
+      "status": 200,
+      "kb": 97.2
+    },
+    {
+      "url": "/img/flyers/certificacion-ec1417.webp",
+      "status": 200,
+      "kb": 95.6
+    },
+    {
+      "url": "/img/galeria/comunidad-02.webp",
+      "status": 200,
+      "kb": 78.8
+    },
+    {
+      "url": "/",
+      "status": 200,
+      "kb": 67.3
+    },
+    {
+      "url": "/img/productos/kit-fresas-lijas.webp",
+      "status": 200,
+      "kb": 63.4
+    },
+    {
+      "url": "/img/galeria/comunidad-04.webp",
+      "status": 200,
+      "kb": 42.5
+    },
+    {
+      "url": "/img/modulos/modulo-08.webp",
+      "status": 200,
+      "kb": 41.0
+    },
+    {
+      "url": "/img/galeria/comunidad-01.webp",
+      "status": 200,
+      "kb": 39.2
+    },
+    {
+      "url": "/img/modulos/modulo-07.webp",
+      "status": 200,
+      "kb": 36.5
+    },
+    {
+      "url": "/img/modulos/modulo-01.webp",
+      "status": 200,
+      "kb": 34.9
+    }
+  ]
+}

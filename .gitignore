@@ -11,5 +11,9 @@ podogeriatrica-html.html
 logo podogeriatrica /
 logo podogeriatrica/
 *foto grupal*
+img/foto-grupal-original.jpeg
 img/comunidad-nueva/
 img/comunidad/
+
+# Dependencias locales (no utilizadas en este proyecto)
+node_modules/

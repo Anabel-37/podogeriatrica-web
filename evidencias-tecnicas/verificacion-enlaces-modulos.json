@@ -1,0 +1,52 @@
+[
+  {
+    "modulo": 1,
+    "status": 200,
+    "url": "https://podogeriatrica.com/descargables/modulo-descargable-1-bioseguridad-higiene-y-manejo-de-instrumental-podologico/"
+  },
+  {
+    "modulo": 2,
+    "status": 200,
+    "url": "https://podogeriatrica.com/descargables/modulo-descargable-2-servicio-podologico-preventivo-paso-a-paso/"
+  },
+  {
+    "modulo": 3,
+    "status": 200,
+    "url": "https://podogeriatrica.com/descargables/modulo-3-podogeriatrica-patologias-frecuentes-en-unas-piely-pie-1/"
+  },
+  {
+    "modulo": 4,
+    "status": 200,
+    "url": "https://podogeriatrica.com/descargables/modulo-descargable-4-patologias-frecuentes-en-unas-piel-y-pie-2/"
+  },
+  {
+    "modulo": 5,
+    "status": 200,
+    "url": "https://podogeriatrica.com/descargables/modulo-descargable-5-anatomia/"
+  },
+  {
+    "modulo": 6,
+    "status": 200,
+    "url": "https://podogeriatrica.com/descargables/modulo-descargable-6-historia-clinica-podologica-y-expediente-del-paciente/"
+  },
+  {
+    "modulo": 7,
+    "status": 200,
+    "url": "https://podogeriatrica.com/descargables/modulo-descargable-7-pie-diabetico-enfermedades-metabolicas-y-prevencion-de-riesgos/"
+  },
+  {
+    "modulo": 8,
+    "status": 200,
+    "url": "https://podogeriatrica.com/descargables/modulo-descargable-8-farmacos-utilizados-en-podologia-y-manejo-de-heridas-simples-y-avanzadas/"
+  },
+  {
+    "modulo": 9,
+    "status": 200,
+    "url": "https://podogeriatrica.com/descargables/modulo-descargable-9-prescripcion-de-plantillas/"
+  },
+  {
+    "modulo": 10,
+    "status": 200,
+    "url": "https://podogeriatrica.com/descargables/modulo-descargable-10-patologias-en-el-retropie/"
+  }
+]
