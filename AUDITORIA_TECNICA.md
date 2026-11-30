@@ -30,7 +30,10 @@
 | **Final 1 (estabilidad)** | **98** | **100** | **100** | **100** | **0,9 s** | **2,3 s** | **0,9 s** | **0 ms** | **0,024** |
 | **Final 2 (estabilidad)** | **98** | **100** | **100** | **100** | **0,9 s** | **2,3 s** | **0,9 s** | **0 ms** | **0,024** |
 | **Final 3 (estabilidad)** | **98** | **100** | **100** | **100** | **0,9 s** | **2,3 s** | **0,9 s** | **0 ms** | **0,024** |
-| **Post-restauración Hero sin difuminado** | **98** | **100** | **100** | **100** | **0,9 s** | **2,3 s** | **0,9 s** | **0 ms** | **0,024** |
+| **Post-restauración Hero sin difuminado (local)** | **98** | **100** | **100** | **100** | **0,9 s** | **2,3 s** | **0,9 s** | **0 ms** | **0,024** |
+| **Producción Vercel 1 (`https://podogeriatrica-web.vercel.app/`)** | **100** | **100** | **100** | **100** | **0,9 s** | **1,9 s** | **0,9 s** | **10 ms** | **0,025** |
+| **Producción Vercel 2 (`https://podogeriatrica-web.vercel.app/`)** | **100** | **100** | **100** | **100** | **0,8 s** | **1,1 s** | **0,8 s** | **0 ms** | **0,024** |
+| **Producción Vercel 3 (`https://podogeriatrica-web.vercel.app/`)** | **100** | **100** | **100** | **100** | **0,8 s** | **1,1 s** | **0,8 s** | **0 ms** | **0,024** |
 
 ### Optimización no destructiva de imágenes aplicada (originales intactos)
 
@@ -127,14 +130,15 @@ Evidencias reales guardadas en:
 - `evidencias-tecnicas/lighthouse-movil-opt-2.report.html` y `.json` — Optimización 2 (`97 / 100 / 100 / 100`).
 - `evidencias-tecnicas/lighthouse-movil-final-1.report.html` / `.json`, `final-2` y `final-3` — **Tres mediciones consecutivas finales de estabilidad** (`98 / 100 / 100 / 100` en las tres ejecuciones).
 - `evidencias-tecnicas/lighthouse-movil-hero-restaurado.report.html` y `.json` — Comprobación real posterior a restaurar la fotografía del Hero sin difuminado desde `img/foto-grupal-original.jpeg` (`98 / 100 / 100 / 100`).
+- `evidencias-tecnicas/lighthouse-vercel-movil-1.report.html` / `.json`, `2` y `3` — **Tres mediciones reales consecutivas en producción sobre Vercel (`https://podogeriatrica-web.vercel.app/`)**: **`100 / 100 / 100 / 100`** en las tres ejecuciones (compresión Brotli `11.6 KB`, `FCP: 0,8 s`, `LCP: 1,1 s`, `TBT: 0 ms`, `CLS: 0,024`).
 - `evidencias-tecnicas/auditoria-tecnica-inicial.json` y `auditoria-tecnica-posterior.json` — Snapshots Chrome CDP (SEO + WCAG + ARIA + responsivo).
 - `evidencias-tecnicas/verificacion-enlaces-modulos.json` — Verificación HTTP de los 10 módulos educativos digitales (`10/10` con `200 OK`).
 
 ---
 
-## 6. Limitaciones y estado previo al cierre del Bloque 4
+## 6. Estado final tras publicación en Vercel
 
-1. **Brecha local de 2 puntos hacia `100/100` en Rendimiento (`98 / 100` local):** Se debe exclusivamente a la falta de compresión HTTP (Gzip/Brotli) del servidor de pruebas local `python3 -m http.server` sobre `index.html` (`56.2 KB`); en producción Vercel aplica compresión Brotli automática. **SPEC 06 (`≥ 90`) está cumplido con holgura (`98 / 100` y `100 / 100`).**
-2. **Recursos visuales y contenido institucional:** La propietaria revisó y autorizó los recursos visuales y el contenido institucional de la landing. La fotografía principal del Hero (`img/hero-podologia.jpg` y copias WebP `700/960/1200`) y las 4 fotografías aprobadas de *Nuestra comunidad* (`img/galeria/comunidad-01.webp` a `04.webp`) se muestran sin difuminado ni distorsiones; los archivos originales locales quedan excluidos del repositorio mediante `.gitignore`.
-3. **Aviso de privacidad:** El archivo `aviso-de-privacidad.html` fue actualizado con el texto aprobado por la propietaria (sin declarar validación jurídica externa).
-4. **Publicación pública en Vercel:** La verificación de la versión pública (`https://podogeriatrica-web.vercel.app/`) se realizará después de recibir autorización expresa de publicación.
+1. **Confirmación de `100 / 100 / 100 / 100` en producción (Vercel):** Como se había diagnosticado en local, al activarse la compresión automática **Brotli** (`56.2 KB → 11.6 KB`) y la red CDN de **Vercel**, el `LCP` móvil bajó de `2,3 s` a **`1,1 s`** y Rendimiento móvil alcanzó **`100 / 100`** de forma consistente en tres mediciones consecutivas (`100 / 100 / 100 / 100`).
+2. **Recursos visuales y contenido institucional:** La propietaria revisó y autorizó los recursos visuales y el contenido institucional de la landing.
+3. **Aviso de privacidad:** El archivo `aviso-de-privacidad.html` (apartado 6 actualizado) fue aprobado por la propietaria y verificado en vivo en `https://podogeriatrica-web.vercel.app/aviso-de-privacidad.html` (sin declarar validación jurídica externa).
+4. **Publicación pública en Vercel verificada:** HTTPS válido, HTTP `200 OK`, 12 secciones completas, 25/25 imágenes cargadas, `0` errores JavaScript y `0` desbordamiento horizontal en `360`–`1440 px`.
